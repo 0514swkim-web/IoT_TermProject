@@ -25,6 +25,13 @@
 
 ## 하드웨어 구성
 
+<p>
+  <img src="docs/images/hardware_setup.jpg" width="57%" alt="상자 위 브레드보드와 라즈베리파이, 옆의 LCD까지 연결한 전체 구성">
+  <img src="docs/images/box_inside.jpg" width="40%" alt="상자 안쪽 천장의 조명과 PIR 모션 센서">
+</p>
+
+> 왼쪽: 상자 위에 라즈베리파이 · 브레드보드(LED)를 올리고 옆에 LCD를 연결한 전체 구성 · 오른쪽: 상자 안쪽에 달린 조명과 PIR 모션 센서
+
 | 부품 | 연결 (BCM) | 역할 |
 |---|---|---|
 | Raspberry Pi | – | 전체 제어, YOLO 추론 |
