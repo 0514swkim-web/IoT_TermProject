@@ -1,0 +1,41 @@
+# 라즈베리파이 홈 폴더에서 딸려 온 시스템 · 개인 파일
+.Xauthority
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.cloud-locale-test.skip
+.sudo_as_admin_successful
+.xsession-errors*
+.gitconfig
+.cache/
+.config/
+.local/
+
+# Home Assistant 비밀 정보 · 실행 데이터
+secrets.yaml
+home-assistant.log*
+home-assistant_v2.db*
+.storage/
+
+# 인증 키 (Google 서비스 계정 등)
+credentials.json
+*.pem
+*.key
+
+# 중첩된 git 저장소 내부 파일
+tempproject/HEAD
+tempproject/config
+tempproject/description
+tempproject/hooks/
+tempproject/index
+tempproject/info/
+tempproject/logs/
+tempproject/objects/
+tempproject/packed-refs
+tempproject/refs/
+temp-clone/
+
+# YOLO 가중치 · Python
+*.pt
+__pycache__/
